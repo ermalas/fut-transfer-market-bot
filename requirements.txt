@@ -1,2 +1,2 @@
 aiogram==3.15.0
-Flask
+Flask==3.1.0
